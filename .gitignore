@@ -1,0 +1,57 @@
+# =============================================
+# Dataset - jangan push ke GitHub
+# =============================================
+fruit/
+
+# =============================================
+# Isi folder outputs - jangan push
+# tapi folder outputs sendiri tetap ada
+# =============================================
+outputs/*.pth
+outputs/*.pt
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+
+# =============================================
+# Jupyter Notebook cache
+# =============================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# =============================================
+# Python cache
+# =============================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# =============================================
+# Environment virtual Python
+# =============================================
+venv/
+env/
+.env
+.venv/
+
+# =============================================
+# OS & Editor
+# =============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =============================================
+# Log dan file sementara
+# =============================================
+*.log
+*.tmp
+*.temp
