@@ -1,6 +1,10 @@
 # =============================================
-# Dataset - jangan push ke GitHub
+# File lokal - tidak perlu di GitHub
 # =============================================
+catatan.txt
+flowchart.drawio
+
+
 fruit/
 
 # =============================================
