@@ -65,12 +65,12 @@ Jalankan cell terakhir — akan muncul jendela dialog untuk memilih gambar dari 
 ## Hasil Pelatihan
 
 | Epoch | Train Loss | Val Loss | mAP@50 |
-|-------|-----------|----------|--------|
-| 1 | - | - | - |
-| 2 | - | - | - |
-| 3 | - | - | - |
+|-------|------------|----------|--------|
+| 1 | 0.4990 | 0.3568 | 49.43% |
+| 2 | 0.3298 | 0.2676 | 61.76% |
+| **3** | **0.2300** | **0.2389** | **84.62% (Terbaik)** |
 
-> Isi tabel di atas dengan hasil training Anda setelah menjalankan notebook.
+> Model terbaik disimpan di `outputs/best_fruit_detector.pth` pada Epoch 3 dengan mAP@50 = **84.62%**.
 
 ---
 
