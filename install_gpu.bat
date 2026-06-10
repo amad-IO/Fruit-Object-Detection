@@ -13,8 +13,8 @@ echo [2/3] Hapus PyTorch lama (CPU only)...
 pip uninstall torch torchvision torchaudio -y
 echo.
 
-echo [3/3] Install PyTorch dengan CUDA 12.1...
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+echo [3/3] Install PyTorch dengan CUDA 12.4 (support CUDA 12.5)...
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
 echo.
 
 echo ============================================
