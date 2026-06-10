@@ -1,8 +1,19 @@
-torch>=2.0.0
-torchvision>=0.15.0
-torchmetrics>=1.0.0
-faster-coco-eval
-tqdm
-pillow
+# ============================================================
+# CPU Version (default)
+# Install dengan: pip install -r requirements.txt
+# ============================================================
+torch
+torchvision
+torchaudio
+torchmetrics
+Pillow
 numpy
 matplotlib
+tqdm
+
+# ============================================================
+# GPU Version (NVIDIA RTX 3050 / RTX 2050 - CUDA 12.1)
+# Install dengan menjalankan file: install_gpu.bat
+# ATAU manual:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# ============================================================
